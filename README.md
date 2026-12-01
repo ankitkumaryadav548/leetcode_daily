@@ -54,6 +54,7 @@
 | ------- |
 | [0198-house-robber](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0198-house-robber) |
 | [0347-top-k-frequent-elements](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0347-top-k-frequent-elements) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Hash Table
 |  |
@@ -64,6 +65,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0347-top-k-frequent-elements) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Dynamic Programming
 |  |
@@ -87,6 +89,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0347-top-k-frequent-elements) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -122,4 +125,12 @@
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/3360-stone-removal-game) |
+## Binary Search
+|  |
+| ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+## Matrix
+|  |
+| ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 <!---LeetCode Topics End-->
