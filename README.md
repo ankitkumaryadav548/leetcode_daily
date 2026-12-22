@@ -52,6 +52,7 @@
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0198-house-robber](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0198-house-robber) |
 | [0347-top-k-frequent-elements](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -133,4 +134,8 @@
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
