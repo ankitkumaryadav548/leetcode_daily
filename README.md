@@ -57,11 +57,13 @@
 | [0347-top-k-frequent-elements](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Hash Table
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0347-top-k-frequent-elements) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Sorting
 |  |
 | ------- |
@@ -99,6 +101,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0347-top-k-frequent-elements) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Quickselect
 |  |
 | ------- |
@@ -142,4 +145,9 @@
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0058-length-of-last-word) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/1684-count-the-number-of-consistent-strings) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1684-count-the-number-of-consistent-strings](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/1684-count-the-number-of-consistent-strings) |
 <!---LeetCode Topics End-->
