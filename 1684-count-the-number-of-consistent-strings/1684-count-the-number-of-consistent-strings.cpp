@@ -43,30 +43,31 @@ class Solution {
 public:
     int countConsistentStrings(string allowed, vector<string>& words) {
 
+        int count = words.size();
+
         bool arr[26] = {false};
 
-        int count = 0;
-
-        // Mark allowed characters as true
+        // Mark allowed characters
         for(int i = 0; i < allowed.size(); i++) {
             arr[allowed[i] - 'a'] = true;
         }
 
-        // Check every word
+        // Check each word
         for(int i = 0; i < words.size(); i++) {
 
+            string word = words[i];
             bool flag = true;
 
-            for(int j = 0; j < words[i].size(); j++) {
+            for(int j = 0; j < word.size(); j++) {
 
-                if(arr[words[i][j] - 'a'] == false) {
+                if(arr[word[j] - 'a'] == false) {
                     flag = false;
                     break;
                 }
             }
 
-            if(flag == true) {
-                count++;
+            if(flag == false) {
+                count--;
             }
         }
 
