@@ -53,6 +53,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0066-plus-one](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0066-plus-one) |
 | [0198-house-robber](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0198-house-robber) |
 | [0347-top-k-frequent-elements](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -78,6 +79,7 @@
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/0070-climbing-stairs) |
 | [3360-stone-removal-game](https://github.com/ankitkumaryadav548/leetcode_daily/tree/master/3360-stone-removal-game) |
 ## Memoization
